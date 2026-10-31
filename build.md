@@ -8,7 +8,7 @@ PrimeVideo: 6.23.23+v15.5.0.70-armv7a
 
 [crimera/piko](https://github.com/crimera/piko) | [crimera/piko-newx](https://github.com/crimera/piko-newx)
   
-Patches: ajstrick81/patches-1.46.2.mpp  
-[Changelog](https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.46.2)
+Patches: ajstrick81/patches-1.48.0.mpp  
+[Changelog](https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.48.0)
 
 CLI: MorpheApp/morphe-desktop-1.20.0-all.jar    
